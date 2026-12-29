@@ -2,18 +2,20 @@
 
 Type a Growtopia item and see the cheapest way to get it: buy it, or make it from cheaper seeds. It can also find worlds that sell it.
 
-## [Download GrowRoute 1.3.0](https://github.com/Zetern/growroute/raw/main/GrowRoute-1.3.0.exe)
+## [Download GrowRoute 2.3.0](https://github.com/Zetern/growroute/raw/main/GrowRoute-2.3.0.exe)
 
 1. Click the link above, then open the downloaded file. There is nothing to install.
 2. Windows may say "Windows protected your PC", because the app is not signed. If you trust it, choose **More info**, then **Run anyway**.
 
 It needs 64-bit Windows 10 or 11. The app tells you when a new version is out.
 
-## New in 1.3.0
+## New in 2.3.0
 
-- Tells you when a new version is out
-- Simpler screens: the answer, where to buy and the steps come first
-- Find worlds that sell an item
+- Game help: helpers notice surgery, villain fights, trades, vending machines, chemsynth, Startopia and cooking by themselves, with a beep at each step
+- Screen reading about 3 times faster
+- Worlds selling an item now come from ads minutes old, newest first, with a Sold out button
+- Alerts on your phone for ready trees, price alerts and Growtopia closing
+- New Tools, Today, Guides and Pets pages, and search from every page
 
 ## Good to know
 

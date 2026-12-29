@@ -1,8 +1,10 @@
 {
-    "version":  "1.3.0",
+    "version":  "2.3.0",
     "notes":  [
-                  "Tells you when a new version is out",
-                  "Simpler screens: the answer, where to buy and the steps come first",
-                  "Find worlds that sell an item"
+                  "Game help: helpers notice surgery, villain fights, trades, vending machines, chemsynth, Startopia and cooking by themselves, with a beep at each step",
+                  "Screen reading about 3 times faster",
+                  "Worlds selling an item now come from ads minutes old, newest first, with a Sold out button",
+                  "Alerts on your phone for ready trees, price alerts and Growtopia closing",
+                  "New Tools, Today, Guides and Pets pages, and search from every page"
               ]
 }
